@@ -66,13 +66,31 @@ Once the data was uploaded the data types were altered due to using OpenCSVSerde
 
 After the table was generate several different queries where performed. The following queries were performed:
 
-Show which restaurants had an aggregate rating equal to 4.9.
-Show which restaurants were a French restaurant.
-Show which restaurants were located in London.
-Show which restaurants had more than 20 locations.
-Show which restaurants were the most expensive.
-Show which restaurants were located in London and were a French restaurant.
-Show which restaurants had online booking and online delivery and combine the answers into a array.
-Show which restaurants were located in the Century City Mall.
-Show which restaurants had the most votes.
-Add description to each restaurant depending on their aggregate rating.
+1. Show which restaurants had an aggregate rating equal to 4.9.
+
+
+2. Show which restaurants were a French restaurant.
+
+
+3. Show which restaurants were located in London.
+
+
+4. Show which restaurants had more than 20 locations.
+
+
+5. Show which restaurants were the most expensive.
+
+
+6. Show which restaurants were located in London and were a French restaurant.
+
+
+7. Show which restaurants had online booking and online delivery and combine the answers into a array.
+
+
+8. Show which restaurants were located in the Century City Mall.
+
+
+9. Show which restaurants had the most votes.
+
+
+10. Add description to each restaurant depending on their aggregate rating.
