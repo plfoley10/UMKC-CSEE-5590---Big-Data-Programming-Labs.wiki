@@ -94,3 +94,8 @@ After the table was generate several different queries where performed. The foll
 
 
 10. Add description to each restaurant depending on their aggregate rating.
+
+6.0 Video Link
+
+
+[https://youtu.be/gvPftMKaezo](https://youtu.be/gvPftMKaezo)
