@@ -22,13 +22,13 @@ The shuffling and sorting step the keys that are similar are grouped together. D
 
 3.0 Full Source Code
 
-https://github.com/plfoley10/UMKC-CSEE-5590---Big-Data-Programming-Labs/blob/master/Lab3/Part1/Documentation/SourceCode.JPG
+![](https://github.com/plfoley10/UMKC-CSEE-5590---Big-Data-Programming-Labs/blob/master/Lab3/Part1/Documentation/SourceCode.JPG)
 
 5.0 Evaluation
 
 The final output is the following:
 
-https://github.com/plfoley10/UMKC-CSEE-5590---Big-Data-Programming-Labs/blob/master/Lab3/Part1/Documentation/Output.JPG
+![](https://github.com/plfoley10/UMKC-CSEE-5590---Big-Data-Programming-Labs/blob/master/Lab3/Part1/Documentation/Output.JPG)
 
 6.0 Video Link
 
