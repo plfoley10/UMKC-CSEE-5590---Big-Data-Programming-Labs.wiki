@@ -6,7 +6,7 @@ The objective for the lab was to create a Spark MapReduce algorithm that determi
 
 The data used was the following:
 
-https://github.com/plfoley10/UMKC-CSEE-5590---Big-Data-Programming-Labs/blob/master/Lab3/Documentation/Data.JPG
+![](https://github.com/plfoley10/UMKC-CSEE-5590---Big-Data-Programming-Labs/blob/master/Lab3/Documentation/Data.JPG)
 
 The first number represents the person and the numbers that follow are the friends of that individual.
 
