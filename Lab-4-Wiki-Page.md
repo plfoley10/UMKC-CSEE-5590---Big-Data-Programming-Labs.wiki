@@ -21,4 +21,6 @@ Word Count Code
 5.0 Evaluation
 
 The final output is the following:
+
+
 ![](https://github.com/plfoley10/UMKC-CSEE-5590---Big-Data-Programming-Labs/blob/master/Lab4/Documentation/Output.JPG)
